@@ -1,3 +1,5 @@
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
 # Job Scraper
 
 This is a web scraper solution that extracts job postings from iCIMS career portals. The project demonstrates proficiency in web scraping, Python development, and containerization.
